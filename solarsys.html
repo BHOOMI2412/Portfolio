@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            position: relative;
+            background-image: url("https://wallpapercave.com/wp/wp9436943.jpg");
+            height: 100%;
+            width: 100%;
+            background-size: cover;
+            width: 100vw;
+            
+         }
+        .orbit{
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+            border-radius: 50%;
+            position: relative;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+
+           
+        }
+        .planet{
+            height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 200px;
+            background-image:url("https://tse3.mm.bing.net/th/id/OIP.-b00pXhM0pG3slhxFmME6AHaHZ?rs=1&pid=ImgDetMain&o=7&rm=3.jpg");
+            background-size: cover;
+         }
+         .or{
+            height: 400px;
+            width: 400px;
+            border: 2px solid;
+            border-radius: 500%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+
+           
+        }
+        .pl{height:50px;
+            width: 50px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 90px;
+            background-image: url("https://tse1.explicit.bing.net/th/id/OIP.DcLn9ex94CAq5UcB5UfFwQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3.jpg");
+            background-size: cover;
+
+        }
+        .orb{
+            height: 500px;
+            width: 500px;
+            border: 2px solid;
+            border-radius: 500%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+        }
+
+
+        .pla{height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 330px;
+            
+            background-image: url("https://cdn.pixabay.com/photo/2011/12/13/14/28/earth-11009_1280.jpg");
+            background-size: cover;
+
+        }
+        .orbi{
+            height: 600px;
+            width: 600px;
+            border: 2px solid;
+            border-radius: 500%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+        }
+        .plan{
+            height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 400px;
+            background-image: url("https://tse4.mm.bing.net/th/id/OIP.3hqvMDbqn7rK7ErO1vUIjwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3.jpg");
+            background-size: cover;
+
+        }
+        .sun{
+            height: 70px;
+            width: 70px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+           
+            box-shadow: 0 0 40px 30px yellow;
+            background-image: url("https://ichef.bbci.co.uk/news/976/cpsprodpb/16DCA/production/_130924639_gettyimages-1406174121-170667a-1.jpg");
+            background-size: cover;
+
+            
+
+        }
+        .orbitt{
+            height: 700px;
+            width: 700px;
+            border: 2px solid black;
+            border-radius: 50%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+
+        }
+        .orbittt{
+            height: 800px;
+            width: 800px;
+            border: 2px solid black;
+            border-radius: 50%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 12s;
+            animation-iteration-count: infinite;
+
+        }
+        .orbiti{
+            height: 900px;
+            width: 900px;
+            border: 2px solid black;
+            border-radius: 50%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 14s;
+            animation-iteration-count: infinite;
+
+        }
+        .orbitit{
+            height: 1000px;
+            width: 1000px;
+            border: 2px solid black;
+            border-radius: 50%;
+            position: absolute;
+            justify-content: center;
+            align-items: center;
+            animation-timing-function: linear;
+           
+            animation-name: rotate;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+
+        }
+        .plana{
+             height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 200px;
+            background-image: url("https://eskipaper.com/images/jupiter-7.jpg");
+            background-size: cover;
+        }
+        .plane{
+             height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 200px;
+            background-image: url("https://th.bing.com/th/id/R.d4e8031a9dfc3873f12c001f89de2397?rik=cyKEMUl7HK37CQ&riu=http%3a%2f%2fc.files.bbci.co.uk%2f17073%2fproduction%2f_105232349_saturn.jpg&ehk=uEaEzgjYuFEZx42bS1SnSccV6FE8aCDDI7ONn%2fWbVAU%3d&risl=&pid=ImgRaw&r=0.jpg") ;
+            background-size: cover;
+        }
+        .planett{
+             height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 250px;
+            background-image: url("https://th.bing.com/th/id/R.e2c91d76bdfdc7ac0ab544f3b80bfe38?rik=dXwjETj%2fg14Xig&riu=http%3a%2f%2fusuaris.tinet.org%2fklunn%2fpics%2fast-uranus.png&ehk=%2fnUwxaTK4Uo7WXBksZT3KvY6N4yZyj8a%2bYoJB2N2S80%3d&risl=&pid=ImgRaw&r=0.jpg");
+            background-size: cover;
+        }
+        .planetit{
+             height:60px;
+            width: 60px;
+            border: 2px solid;
+            border-radius: 50%;
+            position: absolute;
+
+            left: 300px;
+            background-image: url("https://tse2.mm.bing.net/th/id/OIP.Dwex431lPY6R9Qw19SHWYAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3.jpg") ;
+            background-size: cover;
+        } 
+
+        
+        
+        @keyframes rotate{
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+   
+    <div class="orbit"> <div class="planet"></div></div>
+    <div class="or" id="1"><div class="pl" id="2"></div></div>
+    <div class="orb" id="1"><div class="pla" id="2"></div></div>
+    <div class="orbi" id="1"><div class="plan" id="2"></div></div>
+    <div class="sun"></div>
+    <div class="orbitt" id="1"><div class="plana" id="2"></div></div>
+    <div class="orbittt" id="1"><div class="plane" id="2"></div></div>
+    <div class="orbiti" id="1"><div class="planett" id="2"></div></div>
+    <div class="orbitit" id="1"><div class="planetit" id="2"></div></div>
+
+   
+   
+    
+</body>
+</html>

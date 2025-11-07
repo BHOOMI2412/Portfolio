@@ -1,0 +1,120 @@
+ :root {
+  --pink: #ff4ecd;
+  --orange: #ffb86b;
+  --blue: #00b4d8;
+  --bg1: #0f172a;
+  --bg2: #1e1b4b;
+  --text: #f8fafc;
+  --radius: 16px;
+  --shadow: 0 8px 24px rgba(0,0,0,0.3);
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Navbar */
+header {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 34px;
+  background: linear-gradient(90deg, var(--orange), var(--pink));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+nav a {
+  text-decoration: none;
+  color: #cbd5e1;
+  margin: 0 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+  color: var(--orange);
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero span {
+  background: linear-gradient(90deg, var(--orange), var(--pink), var(--blue));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--orange), var(--pink));
+  color: #0f172a;
+  padding: 12px 22px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+  margin: 10px;
+  transition: transform 0.2s;
+}
+.btn:hover { transform: translateY(-3px); }
+.btn.alt {
+  background: linear-gradient(90deg, var(--blue), var(--pink));
+}
+
+/* Page section */
+.page {
+  max-width: 1000px;
+  padding: 40px 20px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.book-card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s;
+}
+.book-card:hover { transform: scale(1.05); }
+
+.song-list {
+  list-style: none;
+  padding-left: 0;
+}
+.song-list li {
+  background: rgba(255,255,255,0.05);
+  margin: 8px 0;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  padding: 20px;
+  text-align: center;
+  color: #94a3b8;
+}

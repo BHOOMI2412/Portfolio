@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMW</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    main {
+      height: 110vh;
+      width: 100vw;
+      /* border: 2px solid; */
+      /* position: relative; */
+      background-image: url(https://bmw.scene7.com/is/image/BMW/Website_Banner_2_v3_desktop:16to9?fmt=webp&wid=2560&hei=1440);
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    article {
+      height: 10vh;
+      width: 100vw;
+      /* border: 2px solid; */
+    }
+
+    nav {
+      height: inherit;
+      width: 90vw;
+      /* border: 2px solid; */
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    ul {
+      height: inherit;
+      /* border: 2px solid; */
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+    nav ul li{
+      height: inherit;
+      display: flex;
+      align-items: center;
+      
+    }
+
+    nav ul li:hover{
+      
+      border-bottom: #1c69d4 solid 2px;
+      
+    }
+    #logo:hover{
+      border-bottom: none;
+ }
+
+    .first {
+      width: 40%;
+    }
+
+    .second {
+      width: 20%;
+    }
+
+    hr {
+      border: 1.5px solid white;
+      width: 90vw;
+      margin: 0 auto;
+    }
+
+    .call {
+      position: absolute;
+      bottom: 150px;
+      right: 50px;
+      
+      position: fixed;
+    }
+
+    #but {
+      height: 50px;
+      width: 200px;
+      color: white;
+      font-size: 16px;
+      background-color: #1c69d4;
+      border: none;
+      position: absolute;
+      left: 100px;
+      top: 70vh;
+    }
+
+    #head {
+      font-size: 40px;
+      text-align: center;
+    }
+
+    section {
+      height: 30vh;
+      width: 100vw;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    p {
+      font-size: 25px;
+    }
+
+    .below {
+      height: 50px;
+      width: 150px;
+      margin-top: 10px;
+    }
+
+    .icon {
+      font-size: 50px;
+    }
+
+    .one {
+      text-align: center;
+      padding-top: 20px;
+    }
+
+    section2 {
+      position: relative;
+      z-index: -1;
+      width: 100vw;
+      display: flex;
+    }
+
+    video {
+      width: 100vw;
+      position: relative;
+    }
+
+    .two {
+      position: absolute;
+      left: 100px;
+    }
+
+    .t1 {
+      color: white;
+      top: 50vh;
+    }
+
+    .t2 {
+      color: white;
+      font-size: 200px;
+      top: 50vh;
+    }
+
+    .t3 {
+      color: white;
+      top: 80vh;
+    }
+
+    .t4 {
+      height: 50px;
+      width: 200px;
+      background-color: #1c69d4;
+      color: white;
+      font-size: 16px;
+      top: 90vh;
+    }
+
+    section3 {
+      position: relative;
+      z-index: -1;
+      width: 100vw;
+      display: flex;
+      color: white;
+    }
+
+    .lux {
+      position: relative;
+    }
+
+    .l1 {
+      position: absolute;
+      top: 300px;
+      left: 100px;
+    }
+
+    .l2 {
+      position: absolute;
+      top: 330px;
+      left: 100px;
+    }
+
+    .l3 {
+      position: absolute;
+      height: 50px;
+      width: 300px;
+      background-image: url(https://bmw.scene7.com/is/image/BMW/GKL_Web_Banner_3000_3000_new:3to1?fmt=webp&wid=2560&hei=853);
+      color: white;
+      top: 370px;
+      left: 100px;
+    }
+
+    section4 {
+      position: relative;
+      z-index: -1;
+      width: 100vw;
+      display: flex;
+      color: white;
+    }
+
+    .master {
+      position: relative;
+    }
+
+    .m1 {
+      position: absolute;
+      top: 180px;
+      left: 100px;
+    }
+
+    .m2 {
+      position: absolute;
+      top: 180px;
+      left: 100px;
+      font-size: 200px;
+    }
+
+    .m3 {
+      position: absolute;
+      top: 370px;
+      left: 100px;
+    }
+
+    .m4 {
+      position: absolute;
+      height: 50px;
+      width: 300px;
+      background-image: url(https://bmw.scene7.com/is/image/BMW/x3-mobile-banner-image-1:3to1?fmt=webp&wid=2560&hei=853);
+      color: white;
+      top: 400px;
+      left: 100px;
+    }
+
+    section5 {
+      position: relative;
+      z-index: -1;
+      width: 100vw;
+      display: flex;
+      color: white;
+    }
+
+    .last {
+      position: relative;
+    }
+
+    .lt1 {
+      position: absolute;
+      top: 150px;
+      left: 100px;
+    }
+
+    .lt2 {
+      position: absolute;
+      top: 145px;
+      left: 100px;
+      font-size: 200px;
+    }
+
+    .lt3 {
+      position: absolute;
+      top: 340px;
+      left: 100px;
+    }
+
+    .lt4 {
+      position: absolute;
+      top: 370px;
+      left: 100px;
+    }
+
+    .lt5 {
+      position: absolute;
+      height: 50px;
+      width: 300px;
+      background-image: url(https://bmw.scene7.com/is/image/BMW/3000x3000_1-1:3to1?fmt=webp&wid=2560&hei=853);
+      color: white;
+      top: 400px;
+      left: 100px;
+    }
+
+    section6 {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 500px;
+      width: 100vw;
+    }
+
+    .f1 {
+      font-size: 30px;
+    }
+
+    .f2 {
+      font-size: 25px;
+    }
+
+    .f3 {
+      height: 50px;
+      width: 150px;
+      border: none;
+      background-color: white;
+      font-size: 20px;
+    }
+
+    footer {
+      height: 110vh;
+      width: 100vw;
+      background-color: rgb(234, 233, 233);
+      }
+    .foot {
+      position: relative;
+    }
+    
+    .ft1 {
+      height: 20vh;
+      width: 100vw;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    } 
+    #ftt11 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 40%;
+    }
+    .r1{
+      display: flex;
+      justify-content: space-around;
+      height: 70vh;
+      width: 100vw;
+      
+      /* border: 2px solid; */
+    }
+    .ft2 ul, .ft3 ul, .ft4 ul, .ft5 ul, .ft6 ul, .ft7 ul {
+      
+      width: 33%;
+      display: inline;
+      
+      
+      
+    }
+    .ft8{
+      height: 10vh;
+      width: 100vw;
+      display: flex;
+      justify-content: right;
+      align-items: center;
+      gap: 20px;
+    }
+    .left{
+      height: 40px;
+      margin-right: 20px;
+    }
+    .ft9{
+      height: 10vh;
+      width: 100vw;
+      display: flex;
+      align-items: center;
+    }
+    .ft9 ul{
+      gap: 20px;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <main>
+    <article>
+      <nav>
+        <ul class="first">
+          <li id="logo">
+            <img 
+              src="https://www.bmw.in/content/dam/bmw/common/images/logo-icons/BMW/BMW_White_Logo.svg.asset.1670245093434.svg"
+              alt="" width="60px" />
+          </li>
+          <li>All Models</li>
+          <li>Electric</li>
+          <li>Visit Online Shop<i class="fa-solid fa-angle-down"></i></li>
+          <li>More BMW<i class="fa-solid fa-angle-down"></i></li>
+        </ul>
+        <ul class="second">
+          <li><i class="fa-regular fa-user"></i></li>
+          <li><i class="fa-solid fa-cart-shopping"></i></li>
+          <li><i class="fa-regular fa-heart"></i></li>
+          <li><i class="fa-solid fa-location-dot"></i></li>
+        </ul>
+      </nav>
+    </article>
+    <hr />
+    <button id="but">Discover Now</button>
+    <img src="https://cdn3.iconfinder.com/data/icons/black-white-social-media/32/phone_logo_social_media-2-1024.png" height="50ox" alt="" class="call">
+  </main>
+  <br /><br />
+  <p id="head">Find your BMW.</p>
+  <br /><br />
+  <section>
+    <div class="one">
+      <i class="fa-solid fa-car icon"></i> <br /><br />
+      <p>Find a new car.</p>
+      <br />
+      <button class="below">Search Now</button>
+    </div>
+    <div class="one">
+      <i class="fa-solid fa-book icon"></i> <br /><br />
+      <p>Book test drive.</p>
+      <br />
+      <button class="below">Request a test drive</button>
+    </div>
+    <div class="one">
+      <i class="fa-regular fa-building icon"></i> <br /><br />
+      <p>Build your own.</p>
+
+      <br />
+      <button class="below">Configure & price</button>
+    </div>
+  </section>
+
+  <section2>
+    <video src="./88481-606110665_small.mp4" height="100%" width="100%" muted loop autoplay controls></video>
+    <p class="two t1">THE NEW</p>
+    <h1 class="two t2">2</h1>
+    <h1 class="two t3">LEAVE BOARINH BEHIND.</h1>
+    <button class="two t4">Skip boring</button>
+  </section2>
+  <br /><br />
+  <section3>
+    <img class="lux"
+      src="https://bmw.scene7.com/is/image/BMW/GKL_Web_Banner_3000_3000_new:3to1?fmt=webp&wid=2560&hei=853"
+      height="500px" width="100%" alt="" />
+    <p class="l1">LUXURY,FAST,FORWARD.</p>
+    <p></p>
+    <p class="l2">THE BMW 7 RANGE.</p>
+    <button class="l3">Discover Now</button>
+  </section3>
+  <br /><br />
+  <section4>
+    <img class="master"
+      src="https://bmw.scene7.com/is/image/BMW/x3-mobile-banner-image-1:3to1?fmt=webp&wid=2560&hei=853" height="500px"
+      width="100%" alt="" />
+    <p class="m1">THE ALL-NEW</p>
+    <p class="m2">X3</p>
+    <p class="m3">MASTER EVERY MOMENT.</p>
+    <button class="m4">Discover Now</button>
+  </section4>
+  <br /><br />
+  <section5>
+    <img src="https://bmw.scene7.com/is/image/BMW/3000x3000_1-1:3to1?fmt=webp&wid=2560&hei=853" alt="" height="500px"
+      width="100%" class="last" />
+    <p class="lt1">THE</p>
+    <p class="lt2">IX1</p>
+    <p class="lt3">LONG WHEELBASE</p>
+    <p class="lt4">DOMINATE EVERYDAY. YOUR WAY.</p>
+    <button class="lt5">Know More</button>
+  </section5>
+  <br /><br /><br />
+  <section6>
+    <div>
+      <img src="https://bmw.scene7.com/is/image/BMW/5series-specialoffers:3to2?fmt=webp&wid=2560&hei=1707"
+        height="500px" alt="" />
+    </div>
+    <div>
+      <p class="f1">BMW Special Offers.</p>
+      <br />
+      <p class="f2">
+        Monthly EMI starting from Rs.38422*/Month. Check Out <br />
+        similar BMW finance <br />
+        offers available across the BMW range.
+      </p>
+      <br />
+      <button class="f3">Know More ></button>
+    </div>
+  </section6>
+  <br /><br /><br />
+
+  <footer>
+    <div class="foot ft1">
+      <div id="ftt11">
+        <img src="https://bmw.scene7.com/is/image/BMW/social-logos-grey-bg?wid=144&hei=144" height="70px" alt="" />
+        <p style="font-size: 20px">
+          Stay up to date with the latest news from BMW
+        </p>
+      </div>
+      <button style="border: none; font-size: 20px">Sign up ></button>
+    </div>
+    <div class="r1">
+      <div class="foot ft2">
+      <h3>Customer Support</h3><br>
+      <ul type="none">
+        <li>Online Genius (FAQ)</li>
+        <li>Accident Support</li>
+        <li>Request for Offer</li>
+      </ul>
+      <br><br><br><br>
+      <div class="foot ft5">
+      <h3>Experience BMW</h3><br>
+  <ul>
+    <li>About us</li>
+    <li>BMW careers</li>
+    <li>BMW.com</li>
+    <li>BMW Group</li>
+    <li>BMW Chennai Plant</li>
+  </ul>
+    </div>
+    </div>
+    <div class="foot ft3">
+      <h3>Assistance & Services</h3><br>
+      <ul type="none">
+        <li>Book a Service Appointment</li>
+        <li>MY BMW App</li>
+        <li>Connected Drive</li>
+        <li>Warranties</li>
+        <li>Remote Software Upgrades</li>
+      </ul>
+      <br><br><br><br>
+      <div class="foot ft6">
+      <h3>Choose & Buy</h3><br>
+      <ul type="none">
+        <li>Build your Own</li>
+    <li>New Cars Search</li>
+    <li>Pre-Book and Exclusive Editions</li>
+    <li>BMW Financial Services</li>
+    <li>Finance & Leasing</li>
+    <li>BMW Offers</li>
+    <li>Book a Test Drive</li>
+
+      </ul >
+    </div>
+    </div>
+    <div class="foot ft4">
+      <h3>Models</h3><br>
+      <ul type="none">
+        <li>BMW X series</li>
+        <li>BMW 7 series</li>
+        <li>BMW 5 series</li>
+        <li>BMW 3 series</li>
+        <li>BMW 2 series</li>
+        <li>BMW M series</li>
+        <li>BMW Concept Cars</li>
+        <li>BMW Protection Vehicles</li>
+        <li>GKL Cars</li>
+      </ul>
+      <br><br><br><br>
+      <div class="foot ft7">
+      <h3>BMW Electric Cars</h3><br>
+      <ul type="none">
+        <li>BMW Electric Vehicles</li>
+
+      </ul>
+    </div>
+    </div>
+    </div>
+    <div class="foot ft8">
+      <img src="https://www.bmw.in/content/dam/bmw/common/footer/social/facebook-color-new.png.asset.1746630387391.png" alt="" class="left">
+      <img src="https://www.bmw.in/content/dam/bmw/common/footer/social/instagram-color-new.png.asset.1746630258793.png" alt="" class="left">
+      <img src="https://www.bmw.in/content/dam/bmw/common/footer/social/youtube-color-new.png.asset.1746630489204.png" alt="" class="left">
+      <img src="https://www.bmw.in/content/dam/bmw/common/footer/social/linkedin-color-new.png.asset.1746630402921.png" alt="" class="left">
+      <img src="https://www.bmw.in/content/dam/bmw/common/footer/social/x-color-new.png.asset.1746630486944.png" alt="" class="left">
+    </div>
+    <div class="foot ft9">
+      <ul>
+        <li>Copyright © BMW AG 2025</li>
+        <li>Legal Disclaimer/Imprint</li>
+        <li>Privacy Policy</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+    
+  </footer>
+</body>
+
+</html>

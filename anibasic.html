@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        div{
+            height: 100px;
+            width:100px;
+            border: 3px solid black;
+            background-color: tomato;
+            animation-name: move;
+            animation: alternate;
+            animation-duration: 5s;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease;
+
+        }
+        @keyframes move{
+            0%{
+                background-color: brown;
+                transform: translateX(opx);
+            }
+            25%{
+                background-color: blue;
+                transform: translate(300px);
+            }
+            75%{
+                background-color: aquamarine;
+                transform: translate(300px,300px);
+            }
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Animation</h1>
+    <div class="box"></div>
+    
+</body>
+</html>

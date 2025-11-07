@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 500px;
+        width: 500px;
+        flex-direction: column;
+    }
+    div{
+    border:2px solid;
+    height: 50px;
+    width: 50px;
+    background-color: blue;}
+    div:hover{
+        /*transform: translate(200px,200px);*/
+        transition: 5s;
+        transition-duration: 3s;
+        transition-delay: 2s;
+       /* transition-timing-function: ease-in;
+        transform: scale(2);*/
+        transform: skew(360deg);
+        transform: rotateX(350deg);
+    }
+   
+    </style>
+
+<body>
+    <main>
+    <h1>transform property</h1>
+    <div class="box1" height:100>
+    
+        
+    </div>
+    </main>
+    
+</body>
+</html>

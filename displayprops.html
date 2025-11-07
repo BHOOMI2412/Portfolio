@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .me{ 
+            width: 200px;
+            border: 2px solid;
+            display:block;
+            background-color: azure;
+        }
+        #a{/*this is how elements can be accessed by id. if the id is given as number it doesnt take...id shud only be alphabet. id can be accessed by # */
+           
+            width: 200px;
+            border: 2px solid;
+            display: block;
+            background-color: blueviolet;
+           
+        }
+        .flex-container{
+             display: flex;
+            height: 900px;
+             width: 900px;
+            border: 2px solid;
+             flex-direction: row;
+             justify-content: space-around;
+             justify-content: center;
+             
+
+
+        }
+        .box{
+           
+            height: 200px;
+             width: 200px;
+            border: 2px solid;
+            
+           
+            
+
+        }
+        #b{
+            background-color: orange;
+        
+        }
+        #c{
+            background-color: blue;
+            align-self: flex-end;
+            
+        }
+        #d{
+            background-color: green;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="me">
+        <h2> hey this is Bhoomika</h2>
+    </div>
+    <div id="a">
+        <h2>lets rock the party</h2>
+     </div>
+    <br>
+    <div class="flex-container">
+    <div class="box" id="b">hey</div>
+    <div class="box" id="c">hi</div>
+    <div class="box" id="d">hola</div>
+    </div>
+</body>
+</html>

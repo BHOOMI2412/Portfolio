@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .gp .p1{/*descendent*/
+            color: blue;
+        }
+        .gp .p2{
+            color: blueviolet;
+        }
+        .gp .c1{
+            background-color: brown;
+        }
+        .gp .d1{
+            background-color: brown;
+        }
+        .gp>.p1{ /*direct child */
+            background-color: pink;
+        }
+        .c1+.c2{/*adjacent sibling*/
+            background-color: beige;
+        }
+        .c1~.c3{/*general sibling*/
+            background-color: aquamarine;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="gp">
+        I am gp
+        <div class="p1"><hr>
+            Iam parent1
+            <hr><div class="c1">p1 du child 1</div>
+            <div class="c2">p1 du child 2</div>
+            <div class="c3">p1 du child 3</div>
+         </div><hr>
+         <div class="p2">
+            i am parent 2
+            <hr><div class="d1">p2 du child 1</div>
+            <div class="d2">p2 du child 2</div>
+            <div class="d3">p2 du child 3</div>
+         </div>
+    </div>
+    
+</body>
+</html>
